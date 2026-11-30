@@ -1,0 +1,12 @@
+CSV cleanup report
+Input rows: 10
+Empty rows skipped: 1
+Clean rows written: 4
+Invalid rows dropped: 3
+Duplicates removed: 2
+Issue counts:
+  - duplicate: 2
+  - invalid email: 2
+  - invalid phone: 1
+  - missing name: 1
+  - missing phone: 1

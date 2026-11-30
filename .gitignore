@@ -1,0 +1,15 @@
+# virtualenv and caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# secrets and local output
+.env
+.env.*
+output/

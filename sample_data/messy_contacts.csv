@@ -1,0 +1,11 @@
+name,email,phone,city,notes
+  john   smith , Jane.Doe@Example.COM , 9055550148, burlington ,  Called Tuesday
+JANE DOE,jane.doe@example.com,+1 (905) 555-0148,BURLINGTON,duplicate of jane by email
+mary-anne o'brien,  MARY.ANNE@Example.org ,905-555-0199, west oakville,prefers Thursday
+  ,bad-email-at-domain,555-0148,Hamilton,missing name and bad contact
+Alex Nguyen,alex@example.com,1-416-555-0172,  waterdown  ,  
+alex nguyen,ALEX@EXAMPLE.COM,4165550172,Waterdown,same person again
+Pat Singh,pat.singh@,905.555.0110,Aldershot,broken email
+Chris Li,chris.li@example.net,,Oakville,missing phone
+  ,,  ,  ,
+Samira Khan,samira.khan@example.ca,905 555 0166,   aldershot  ,"  existing customer  "
